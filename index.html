@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080516">
+  <meta name="description" content="Enchanted Bouquet — a cinematic generative-art experience made with JavaScript Canvas and Python.">
+  <title>Enchanted Bouquet — Generative Art</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <main class="experience">
+    <canvas id="scene" aria-label="Animated glowing bouquet with butterflies and floating sparkles"></canvas>
+    <div class="vignette"></div>
+    <header class="topbar">
+      <a class="wordmark" href="./" aria-label="Enchanted Bouquet home">
+        <span class="wordmark-mark">✳</span> ENCHANTED <span>BOUQUET</span>
+      </a>
+      <span class="top-note">A GENERATIVE ART EXPERIENCE</span>
+    </header>
+    <section class="hero">
+      <p class="eyebrow"><span></span> A LITTLE MAGIC, CODED INTO LIFE</p>
+      <h1>Where flowers<br><em>learn to glow.</em></h1>
+      <p class="intro">An ever-blooming bouquet of light, drifting petals and curious butterflies. Made with code, shaped by imagination.</p>
+      <div class="actions">
+        <button id="pauseButton" class="primary-button" type="button"><span class="button-icon">Ⅱ</span> Pause animation</button>
+        <button id="sparkleButton" class="text-button" type="button">Make a wish <span>✧</span></button>
+      </div>
+    </section>
+    <footer class="footer">
+      <span>GENERATIVE ART · 2026</span>
+      <span class="footer-center"><i></i> EVERY PARTICLE HAS A PURPOSE</span>
+      <a href="https://github.com/" target="_blank" rel="noreferrer">EXPLORE THE CODE ↗</a>
+    </footer>
+    <div class="corner-glow"></div>
+  </main>
+  <script src="assets/js/animation.js"></script>
+</body>
+</html>
